@@ -1,8 +1,8 @@
-# Antony Nick's Contact Chess
+# Anthony Nick's Contact Chess
 
 > A hidden-information chess variant where pieces are invisible until they make contact — like reconnaissance troops discovering the enemy only when they collide.
 
-Standard chess assumes both armies stand in the open and see each other. Real combat hasn't worked that way for over a century: soldiers hide in trenches and ambushes, rarely know where the enemy is, and send small reconnaissance groups that discover the enemy only on contact. **Contact Chess** brings that reality to the board.
+Standard chess assumes both armies stand in the open and see each other. Real combat hasn't worked that way for over a century: soldiers hide in trenches and ambushes, rarely know where the enemy is, and send small reconnaissance groups that discover the enemy only on contact. **Anthony Contact Chess** brings that reality to the board.
 
 The idea dates back to a thought I had around 2005 — before I knew that hidden-information chess had been explored since the late 19th century. The rules here are my own formulation, and the contact-based visibility mechanic is, as far as I can establish, original.
 
@@ -42,7 +42,7 @@ The bot plays Black and sees only the pieces visible to it under the active mode
 
 Open the game in your browser — no installation, no server:
 
-- **Play online:** https://AnthonyNickPro.github.io/Anthony-contact-chess/ *(enable GitHub Pages to activate this link)*
+- **Play online:** https://AnthonyNickPro.github.io/Anthony-Сontact-Сhess/ *(enable GitHub Pages to activate this link)*
 - **Run locally:** open `chess_v9.html` in any modern browser.
 
 ## Prior art & credit
