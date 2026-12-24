@@ -42,7 +42,7 @@ The bot plays Black and sees only the pieces visible to it under the active mode
 
 Open the game in your browser — no installation, no server:
 
-- **Play online:** https://AnthonyNickPro.github.io/Anthony-contact-chess/ *(enable GitHub Pages to activate this link)*
+- **Play online:** https://AnthonyNickPro.github.io/Anthony-Contact-Chess/ *(enable GitHub Pages to activate this link)*
 - **Run locally:** open `contact-chess.html` in any modern browser.
 
 ## Prior art & credit
