@@ -7,11 +7,12 @@ Standard chess assumes both armies stand in the open and see each other. Real co
 
 The idea dates back to a thought I had around 2005 — before I knew that hidden-information chess had been explored since the late 19th century. The rules here are my own formulation, and the contact-based visibility mechanic is, as far as I can establish, original.
 
-## Origin
+## Play
 
-Around twenty years ago I began to think that the rules of chess no longer match real combat. They were designed for a time when two armies lined up in the open, in plain sight, on a single field. But battle changed long ago — soldiers hide in trenches and ambushes, rarely know where the enemy is, and send small groups on reconnaissance-in-force, discovering the enemy only when they collide. I wanted to bring that reality into chess.
+Open the game in your browser — no installation, no server:
 
-I didn't know then that others had explored hidden-information chess since the late 19th century — but the rules I formulated are my own, and the contact mechanic is, as far as I can establish, original.
+- **Play online:** https://AnthonyNickPro.github.io/Anthony-Сontact-Сhess/ *(enable GitHub Pages to activate this link)*
+- **Run locally:** open `chess_v9.html` in any modern browser.
 
 ## How it differs from standard chess
 
@@ -39,12 +40,11 @@ The bot plays Black and sees only the pieces visible to it under the active mode
 - It uses that memory to estimate where the piece might have moved.
 - It avoids repeating positions and actively tries to deliver checkmate.
 
-## Play
+## Origin
 
-Open the game in your browser — no installation, no server:
+Around twenty years ago I began to think that the rules of chess no longer match real combat. They were designed for a time when two armies lined up in the open, in plain sight, on a single field. But battle changed long ago — soldiers hide in trenches and ambushes, rarely know where the enemy is, and send small groups on reconnaissance-in-force, discovering the enemy only when they collide. I wanted to bring that reality into chess.
 
-- **Play online:** https://AnthonyNickPro.github.io/Anthony-Сontact-Сhess/ *(enable GitHub Pages to activate this link)*
-- **Run locally:** open `chess_v9.html` in any modern browser.
+I didn't know then that others had explored hidden-information chess since the late 19th century — but the rules I formulated are my own, and the contact mechanic is, as far as I can establish, original.
 
 ## Prior art & credit
 
