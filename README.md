@@ -1,4 +1,5 @@
 # Anthony Nick's Contact Chess
+<img width="800" height="473" alt="screen2" src="https://github.com/user-attachments/assets/7a88ce07-586f-4caf-a2ac-12154a51705a" />
 
 > A hidden-information chess variant where pieces are invisible until they make contact — like reconnaissance troops discovering the enemy only when they collide.
 
